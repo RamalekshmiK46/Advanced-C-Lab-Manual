@@ -55,7 +55,24 @@ int main() {
 
 Output:
 
-// paste the output screenshot
+Enter number of persons: 3
+
+Person 1
+Enter name: Ananya
+Enter age: 12
+
+Person 2
+Enter name: Aarav
+Enter age: 5
+
+Person 3
+Enter name: Meera
+Enter age: 6
+
+--- Vaccine Eligibility Report (Age > 6) ---
+Name: Ananya | Age: 12 | Vaccine Eligibility: Yes
+Name: Aarav  | Age: 5  | Vaccine Eligibility: No
+Name: Meera  | Age: 6  | Vaccine Eligibility: No
 
 
 Result:

@@ -12,15 +12,48 @@ Algorithm:
 7.	Return 0
  
 Program:
+```
 
-//type your code here
+#include <stdio.h>
 
+struct numbers {
+    int a;
+    int b;
+};
 
+struct numbers add(struct numbers x) {
+    struct numbers result;
+    result.a = x.a;
+    result.b = x.b;
+    return result;
+}
+
+int main() {
+    struct numbers n, sum_info;
+
+    printf("Enter value for a: ");
+    scanf("%d", &n.a);
+
+    printf("Enter value for b: ");
+    scanf("%d", &n.b);
+
+    sum_info = add(n);
+
+    printf("Numbers: a = %d, b = %d\n", sum_info.a, sum_info.b);
+    printf("Sum = %d\n", sum_info.a + sum_info.b);
+
+    return 0;
+}
+
+```
 
 
 Output:
 
-//paste your output screenshots here
+Enter value for a: 15
+Enter value for b: 25
+Numbers: a = 15, b = 25
+Sum = 40
 
 
 
